@@ -1,0 +1,323 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #f3f9fa;
+    color: #193b4a;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e8edef;
+}
+
+.logo {
+    color: #167c91;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.back-button {
+    background: #167c91;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #105d70;
+}
+
+
+/* MAIN */
+
+.main {
+    width: 90%;
+    max-width: 850px;
+    margin: 65px auto;
+}
+
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #16879a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.heading h1 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.heading p {
+    color: #84939c;
+    font-size: 14px;
+}
+
+
+/* BOOKING CARD */
+
+.booking-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(30, 100, 120, 0.07);
+}
+
+.card-heading {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf1f4;
+}
+
+.card-heading h2 {
+    font-size: 22px;
+}
+
+.card-heading p {
+    color: #89979e;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+
+/* INPUTS */
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e0e9ec;
+    border-radius: 9px;
+    outline: none;
+    background: #fbfdfe;
+    color: #193b4a;
+    font-family: Tahoma, sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #16879a;
+    box-shadow: 0 0 0 3px rgba(22, 124, 145, 0.08);
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.message-field {
+    margin-top: 22px;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-button {
+    width: 100%;
+    border: none;
+    background: #167c91;
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    font-family: Tahoma, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: #105d70;
+    transform: translateY(-2px);
+}
+
+.form-note {
+    text-align: center;
+    color: #89979e;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+    display: none;
+    text-align: center;
+    padding: 45px 20px;
+    background: #f0faf8;
+    border-radius: 15px;
+    animation: showMessage 0.5s ease;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 22px;
+    background: #16879a;
+    color: white;
+    border-radius: 50%;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-message h2 {
+    color: #167c91;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.success-message p {
+    color: #71818c;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.success-message .success-main {
+    color: #193b4a;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.home-button {
+    display: inline-block;
+    margin-top: 22px;
+    background: #167c91;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background: #105d70;
+}
+
+.again-button {
+    display: block;
+    margin: 15px auto 0;
+    border: none;
+    background: transparent;
+    color: #167c91;
+    font-family: Tahoma, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.again-button:hover {
+    text-decoration: underline;
+}
+
+
+/* ANIMATION */
+
+@keyframes showMessage {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #89979e;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .main {
+        margin: 35px auto;
+    }
+
+    .booking-card {
+        padding: 23px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .header {
+        padding: 18px 5%;
+        gap: 12px;
+    }
+
+    .success-message h2 {
+        font-size: 22px;
+    }
+
+}

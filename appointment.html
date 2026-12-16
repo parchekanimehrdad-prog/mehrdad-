@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>رزرو نوبت آنلاین | لبخند نو</title>
+
+    <link rel="stylesheet" href="appointment.css">
+
+</head>
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            ✦ لبخند نو
+        </a>
+
+        <a href="index.html" class="back-button">
+            بازگشت به صفحه اصلی
+        </a>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <section class="heading">
+
+            <span>ONLINE APPOINTMENT</span>
+
+            <h1>رزرو نوبت آنلاین</h1>
+
+            <p>
+                برای دریافت نوبت در کلینیک لبخند نو،
+                فرم زیر را تکمیل کنید.
+            </p>
+
+        </section>
+
+
+        <!-- BOOKING CARD -->
+
+        <section class="booking-card">
+
+            <div class="card-heading" id="cardHeading">
+
+                <h2>اطلاعات مراجعه‌کننده</h2>
+
+                <p>لطفاً اطلاعات خود را وارد کنید.</p>
+
+            </div>
+
+
+            <!-- FORM -->
+
+            <form id="appointmentForm">
+
+                <div class="form-grid">
+
+                    <div class="field">
+
+                        <label for="fullname">
+                            نام و نام خانوادگی
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="نام کامل شما"
+                            required>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="phone">
+                            شماره تماس
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="09xxxxxxxxx"
+                            pattern="[0-9۰-۹٠-٩+\-\s]{8,15}"
+                            required>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="service">
+                            نوع خدمات
+                        </label>
+
+                        <select id="service" name="service" required>
+
+                            <option value="">انتخاب خدمات</option>
+
+                            <option value="implant">ایمپلنت دندان</option>
+
+                            <option value="beauty">زیبایی دندان</option>
+
+                            <option value="orthodontics">ارتودنسی</option>
+
+                            <option value="whitening">سفید کردن دندان</option>
+
+                            <option value="root">درمان ریشه</option>
+
+                            <option value="children">دندانپزشکی کودکان</option>
+
+                            <option value="general">معاینه عمومی</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="doctor">
+                            انتخاب پزشک
+                        </label>
+
+                        <select id="doctor" name="doctor" required>
+
+                            <option value="">انتخاب پزشک</option>
+
+                            <option value="doctor1">پزشک اول</option>
+
+                            <option value="doctor2">پزشک دوم</option>
+
+                            <option value="any">بدون ترجیح</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="date">
+                            تاریخ مراجعه
+                        </label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="time">
+                            ساعت مراجعه
+                        </label>
+
+                        <select id="time" name="time" required>
+
+                            <option value="">انتخاب ساعت</option>
+
+                            <option value="09:00">09:00</option>
+
+                            <option value="10:00">10:00</option>
+
+                            <option value="11:00">11:00</option>
+
+                            <option value="12:00">12:00</option>
+
+                            <option value="14:00">14:00</option>
+
+                            <option value="15:00">15:00</option>
+
+                            <option value="16:00">16:00</option>
+
+                            <option value="17:00">17:00</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESCRIPTION -->
+
+                <div class="field message-field">
+
+                    <label for="message">
+                        توضیحات بیشتر
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="توضیحات خود را بنویسید..."></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button type="submit" class="submit-button">
+                    ثبت درخواست نوبت
+                </button>
+
+                <p class="form-note">
+                    درخواست شما پس از بررسی توسط کلینیک پیگیری می‌شود.
+                </p>
+
+            </form>
+
+
+            <!-- SUCCESS MESSAGE -->
+
+            <div id="successMessage" class="success-message">
+
+                <div class="success-icon">
+                    ✓
+                </div>
+
+                <h2>با تشکر از شما!</h2>
+
+                <p class="success-main">
+                    درخواست شما با موفقیت ثبت شد.
+                </p>
+
+                <p>
+                    از انتخاب کلینیک دندانپزشکی لبخند نو سپاسگزاریم.
+                </p>
+
+                <a href="index.html" class="home-button">
+                    بازگشت به صفحه اصلی
+                </a>
+
+                <button
+                    type="button"
+                    class="again-button"
+                    onclick="location.reload()">
+
+                    ثبت درخواست جدید
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © تمامی حقوق برای کلینیک دندانپزشکی لبخند نو محفوظ است.
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const form = document.getElementById("appointmentForm");
+
+        const successMessage = document.getElementById("successMessage");
+
+        const dateInput = document.getElementById("date");
+
+        const cardHeading = document.getElementById("cardHeading");
+
+
+        // جلوگیری از انتخاب تاریخ گذشته
+
+        const today = new Date();
+
+        const year = today.getFullYear();
+
+        const month = String(today.getMonth() + 1).padStart(2, "0");
+
+        const day = String(today.getDate()).padStart(2, "0");
+
+        dateInput.min = `${year}-${month}-${day}`;
+
+
+        // ثبت درخواست
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if (!form.checkValidity()) {
+
+                form.reportValidity();
+
+                return;
+
+            }
+
+            form.style.display = "none";
+
+            cardHeading.style.display = "none";
+
+            successMessage.style.display = "block";
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
